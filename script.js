@@ -1,8 +1,12 @@
 
-const WHATSAPP = '5511959105383';
+// ⚠ Número único do WhatsApp — troque só aqui
+const WHATSAPP = '5511946018948';
+document.querySelectorAll('[data-wa]').forEach(a => a.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(a.dataset.wa)}`);
+const yr = document.getElementById('year'); if (yr) yr.textContent = new Date().getFullYear();
 
 // MARQUEE
-const mqWords = ['Reels', 'Edição Profissional', 'Roteiros', 'Legendas', 'Estratégia', 'Resultados', 'Engajamento', 'Vendas', 'Crescimento', 'Instagram', 'Criação de Sites'];
+const mqWords = ['Edição de Vídeo', 'Gravação', 'Fotos de Produto', 'Redes Sociais', 'Landing Page', 'Web Design'];
+
 const mq = document.getElementById('mq');
 const mqH = [...mqWords, ...mqWords, ...mqWords, ...mqWords].map(w => `<span class="marquee-item">${w} <span style="opacity:.4">▸</span></span>`).join('');
 mq.innerHTML = mqH + mqH;
@@ -20,11 +24,11 @@ initReveal();
 let currentPlan = '';
 function openOrc(plan) {
     currentPlan = plan || '';
-    document.getElementById('orcPlanChip').textContent = currentPlan || 'Serviço não selecionado';
+    const sel = document.getElementById('fServico'); if (currentPlan) sel.value = currentPlan;
     document.getElementById('orcOverlay').classList.add('show');
     document.getElementById('orcModal').classList.add('show');
     document.body.style.overflow = 'hidden';
-    document.getElementById('fNome').focus();
+    setTimeout(() => document.getElementById('fNome').focus(), 50);
 }
 function closeOrc() {
     document.getElementById('orcOverlay').classList.remove('show');
@@ -32,14 +36,15 @@ function closeOrc() {
     document.body.style.overflow = '';
 }
 
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeOrc(); });
 document.getElementById('orcOverlay').addEventListener('click', closeOrc);
 document.getElementById('orcClose').addEventListener('click', closeOrc);
 
 // open buttons
-document.querySelectorAll('.btn-plan,.btn-site-orcamento,[data-plan]').forEach(btn => {
+document.querySelectorAll('[data-plan]').forEach(btn => {
     btn.addEventListener('click', () => openOrc(btn.dataset.plan || ''));
 });
-['navOrcBtn', 'navOrcBtn2', 'ctaOrcBtn', 'footerOrcBtn', 'mmOrc', 'customSiteBtn'].forEach(id => {
+['navOrcBtn2', 'footerOrcBtn', 'mmOrc'].forEach(id => {
     const el = document.getElementById(id);
     if (el) el.addEventListener('click', (e) => { e.preventDefault(); openOrc(el.dataset.plan || ''); });
 });
@@ -54,12 +59,12 @@ document.getElementById('sendWaBtn').addEventListener('click', () => {
     let txt = `🚀 *Solicitação de Orçamento — Kezai Digital*\n\n`;
     txt += `👤 *Nome:* ${nome}\n`;
     txt += `🏢 *Negócio:* ${neg}\n`;
-    txt += `📦 *Serviço/Plano:* ${currentPlan || 'Não especificado'}\n`;
+    txt += `📦 *Serviço/Plano:* ${document.getElementById('fServico').value}\n`;
     if (msg) txt += `💬 *Mensagem:* ${msg}\n`;
     txt += `\n_Aguardo o retorno. Obrigado!_`;
 
     window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(txt)}`, '_blank');
-    showToast('Orçamento enviado! Retorno em breve 🚀');
+    showToast('Abrindo o WhatsApp… 🚀');
     closeOrc();
     document.getElementById('fNome').value = '';
     document.getElementById('fNegocio').value = '';
@@ -80,7 +85,7 @@ document.querySelectorAll('.mm-link').forEach(l => l.addEventListener('click', (
 /* ── CAROUSEL PLANOS ─────────────────────────────────────────
    Ativo apenas quando plans-container está em modo flex/scroll
    ──────────────────────────────────────────────────────────── */
-(function() {
+(function () {
     const container = document.getElementById('plans-container');
     if (!container) return;
 

@@ -5,12 +5,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>Kezai DIgital — Conteúdo que Gera Resultados</title>
+    <title>Kezai Digital — Vídeo, foto, redes sociais e sites para negócios locais</title>
+    <meta name="description"
+        content="Edição e gravação de vídeo, fotos de produto, gestão de redes sociais, landing pages e sites para negócios locais. Contrate só o serviço que precisa e peça orçamento sem compromisso.">
+    <meta name="theme-color" content="#1B5FEC">
+    <meta property="og:title" content="Kezai Digital — Vídeo, foto, redes sociais e sites">
+    <meta property="og:description"
+        content="Contrate só o serviço que o seu negócio precisa. Orçamento sem compromisso.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://kezaidigital.vercel.app/img/logo.png">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="icon" type="image/png" href="./img/logo.jpeg">
     <link
         href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
         rel="stylesheet">
+
+</head>
 
 <body>
 
@@ -20,24 +31,26 @@
     <nav>
         <a href="#" class="nav-logo"><img src="./img/logo.png" alt="Kezai"></a>
         <ul class="nav-links">
-            <li><a href="#planos">Planos de Conteúdo</a></li>
-            <li><a href="#sites">Sites</a></li>
-         <!--<li><a href="portfolio.html">Portfólio de Vídeos</a></li>-->   
-            <li><a href="#orcamento" id="navOrcBtn">Orçamento</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#planos">Redes Sociais</a></li>
+            <li><a href="#sites">Portfólio</a></li>
+            <li><a href="#faq">Dúvidas</a></li>
         </ul>
         <div style="display:flex;align-items:center;gap:12px">
             <a href="#orcamento" class="nav-cta" id="navOrcBtn2">Pedir Orçamento</a>
-            <button class="hamburger" id="menuBtn"><span></span><span></span><span></span></button>
+            <button class="hamburger" id="menuBtn"
+                aria-label="Abrir menu"><span></span><span></span><span></span></button>
         </div>
     </nav>
 
     <!-- MOBILE MENU -->
     <div class="mobile-menu" id="mobileMenu">
-        <button class="mm-close" id="mmClose">✕</button>
-        <a class="mm-link" href="#planos">Planos</a>
-        <a class="mm-link" href="#sites">Sites</a>
-        <a class="mm-link" href="portfolio.html">Portfólio de Vídeos</a>
-        <a class="mm-link" href="#" id="mmOrc" style="color:var(--purple3)">Orçamento</a>
+        <button class="mm-close" id="mmClose" aria-label="Fechar menu">✕</button>
+        <a class="mm-link" href="#servicos">Serviços</a>
+        <a class="mm-link" href="#planos">Redes Sociais</a>
+        <a class="mm-link" href="#sites">Portfólio</a>
+        <a class="mm-link" href="#faq">Dúvidas</a>
+        <a class="mm-link" href="#" id="mmOrc" style="color:var(--purple3)">Pedir orçamento</a>
     </div>
 
     <!-- HERO -->
@@ -48,25 +61,22 @@
             <div class="hero-grid-line"></div>
         </div>
         <div class="hero-content">
-            <div class="hero-badge">Kezai Digital — Conteúdo Estratégico</div>
-            <h1>Transformo<span>Vídeos em Clientes</span></h1>
-            <p class="hero-desc">Conteúdo estratégico que atrai, prende e converte. Sua marca no topo, sempre.</p>
+            <div class="hero-badge">Vídeo · Foto · Redes · Sites</div>
+            <h1>Imagem profissional que <span>traz clientes</span></h1>
+            <p class="hero-desc">Vídeo, foto, redes sociais e sites para negócios locais. Contrate só o serviço que você
+                precisa e peça orçamento sem compromisso.</p>
             <div class="hero-btns">
-                <a href="#planos" class="btn-purple">Ver Planos</a>
-                <a href="#sites" class="btn-outline-p">Criar Site</a>
+                <button class="btn-purple" data-plan="Ainda não sei — quero conversar">Pedir Orçamento</button>
+                <a href="#servicos" class="btn-outline-p">Ver Serviços</a>
             </div>
             <div class="hero-stats">
                 <div class="hs-item">
-                    <div class="hs-num">500+</div>
-                    <div class="hs-lbl">Vídeos Entregues</div>
+                    <div class="hs-num">6</div>
+                    <div class="hs-lbl">Serviços, pode contratar separadamente</div>
                 </div>
                 <div class="hs-item">
-                    <div class="hs-num">100%</div>
-                    <div class="hs-lbl">Foco em Resultado</div>
-                </div>
-                <div class="hs-item">
-                    <div class="hs-num">3x</div>
-                    <div class="hs-lbl">Mais Alcance</div>
+                    <div class="hs-num">1:1</div>
+                    <div class="hs-lbl">Atendimento direto no WhatsApp</div>
                 </div>
             </div>
         </div>
@@ -78,34 +88,85 @@
         <div class="marquee-track" id="mq"></div>
     </div>
 
-    <!-- FEATURES -->
+    <!-- SERVIÇOS -->
+    <section id="servicos">
+        <div class="wrap">
+            <div class="reveal">
+                <div class="eyebrow">Serviços</div>
+                <h2 class="sec-title">Contrate só o que <span class="ac">você precisa</span></h2>
+                <p class="kp-sec-sub">Cada serviço é vendido separado, sem pacote fechado. Escolha um ou combine quantos
+                    quiser.</p>
+            </div>
+            <div class="services-grid">
+                <div class="svc reveal">
+                    <span class="svc-n">01</span>
+                    <h3 class="svc-t">Edição de vídeo</h3>
+                    <p class="svc-d">Cortes, legendas, ritmo e identidade visual para Reels, TikTok e YouTube.</p>
+                    <button class="svc-btn" data-plan="Edição de vídeo">Pedir orçamento</button>
+                </div>
+                <div class="svc reveal">
+                    <span class="svc-n">02</span>
+                    <h3 class="svc-t">Gravação de vídeo</h3>
+                    <p class="svc-d">Captação de vídeo no seu negócio, pensada para as redes sociais.</p>
+                    <button class="svc-btn" data-plan="Gravação de vídeo">Pedir orçamento</button>
+                </div>
+                <div class="svc reveal">
+                    <span class="svc-n">03</span>
+                    <h3 class="svc-t">Fotos de produto e ambiente</h3>
+                    <p class="svc-d">Imagens limpas e atrativas para catálogo, loja virtual e redes.</p>
+                    <button class="svc-btn" data-plan="Fotos de produto e ambiente">Pedir orçamento</button>
+                </div>
+                <div class="svc reveal">
+                    <span class="svc-n">04</span>
+                    <h3 class="svc-t">Gestão de redes sociais</h3>
+                    <p class="svc-d">Planejamento, conteúdo e calendário para o seu Instagram.</p>
+                    <button class="svc-btn" data-plan="Gestão de redes sociais">Pedir orçamento</button>
+                </div>
+                <div class="svc reveal">
+                    <span class="svc-n">05</span>
+                    <h3 class="svc-t">Landing page</h3>
+                    <p class="svc-d">Uma página focada em uma ação: chamar no WhatsApp, agendar ou comprar.</p>
+                    <button class="svc-btn" data-plan="Landing page">Pedir orçamento</button>
+                </div>
+                <div class="svc reveal">
+                    <span class="svc-n">06</span>
+                    <h3 class="svc-t">Site completo</h3>
+                    <p class="svc-d">Site com várias páginas, catálogo ou cardápio, com a cara da sua marca.</p>
+                    <button class="svc-btn" data-plan="Site completo (web design)">Pedir orçamento</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
     <div class="features-strip">
-        <div class="feat-item reveal"><span class="feat-icon">▶️</span>
-            <div class="feat-title">Vídeos que Prendem</div>
-            <div class="feat-desc">Edição profissional que captura atenção nos primeiros segundos</div>
+        <div class="feat-item reveal"><span class="feat-icon">1</span>
+            <div class="feat-title">Você chama</div>
+            <div class="feat-desc">Conta o que precisa pelo botão de orçamento.</div>
         </div>
-        <div class="feat-item reveal rd1"><span class="feat-icon">🎯</span>
-            <div class="feat-title">Estratégia que Vende</div>
-            <div class="feat-desc">Roteiros com gatilhos mentais focados em conversão</div>
+        <div class="feat-item reveal"><span class="feat-icon">2</span>
+            <div class="feat-title">Proposta</div>
+            <div class="feat-desc">Você recebe valor e prazo no WhatsApp.</div>
         </div>
-        <div class="feat-item reveal rd2"><span class="feat-icon">📈</span>
-            <div class="feat-title">Conteúdo Diário</div>
-            <div class="feat-desc">Frequência consistente para crescer no algoritmo</div>
+        <div class="feat-item reveal"><span class="feat-icon">3</span>
+            <div class="feat-title">Produção</div>
+            <div class="feat-desc">Criamos e você acompanha e aprova.</div>
         </div>
-        <div class="feat-item reveal rd3"><span class="feat-icon">👑</span>
-            <div class="feat-title">Sua Marca no Topo</div>
-            <div class="feat-desc">Identidade visual forte e posicionamento premium</div>
+        <div class="feat-item reveal"><span class="feat-icon">4</span>
+            <div class="feat-title">Entrega</div>
+            <div class="feat-desc">Material pronto para publicar ou usar.</div>
         </div>
     </div>
 
-        <!-- PLANOS -->
+    <!-- PLANOS -->
     <section id="planos">
         <div class="wrap">
 
             <div class="reveal">
-                <div class="eyebrow">Planos de Conteúdo</div>
-                <h2 class="sec-title">Gestão que <span class="ac">gera resultado</span></h2>
-                <p class="kp-sec-sub">Conteúdo estratégico para o Instagram do seu negócio crescer de forma consistente e profissional.</p>
+                <div class="eyebrow">Gestão de redes sociais</div>
+                <h2 class="sec-title">Planos mensais para o seu <span class="ac">Instagram</span></h2>
+                <p class="kp-sec-sub">Prefere acompanhamento contínuo? Escolha um plano mensal de conteúdo e deixe o
+                    Instagram do seu negócio em dia.</p>
             </div>
 
             <!-- Setas (tablet/mobile) -->
@@ -121,8 +182,7 @@
 
                 <!-- ── PLANO START ── -->
                 <div class="plan-card">
-                    <div class="plan-badge">🥉</div>
-                    <p class="plan-level">Plano Inicial</p>
+                    <p class="plan-level">Para começar</p>
                     <h3 class="plan-name">Kezai <em>Start</em></h3>
                     <p class="plan-desc">Ideal para negócios que querem começar a aparecer melhor no Instagram.</p>
 
@@ -145,14 +205,13 @@
                     </ul>
 
                     <div class="plan-cta-btn">
-                        <a href="https://wa.me/5511959105383?text=Olá,%20tenho%20interesse%20no%20Plano%20Kaizen%20Premium!" target="_blank" rel="noopener">Quero esse plano</a>
+                        <button data-plan="Plano Kezai Start">Quero esse plano</button>
                     </div>
                 </div>
 
                 <!-- ── PLANO PRO (featured) ── -->
                 <div class="plan-card featured">
-                    <div class="plan-badge">🥈</div>
-                    <p class="plan-level">Mais Popular</p>
+                    <p class="plan-level">Para crescer</p>
                     <h3 class="plan-name">Kezai <em>Pro</em></h3>
                     <p class="plan-desc">Para empresas que querem crescer de forma consistente no digital.</p>
 
@@ -169,18 +228,17 @@
                     </ul>
 
                     <div class="plan-bonus">
-                        🎁&nbsp; Landing Page profissional com valor reduzido
+                        🎁&nbsp; Landing page com valor reduzido
                     </div>
 
                     <div class="plan-cta-btn">
-                        <a href="https://wa.me/5511959105383?text=Olá,%20tenho%20interesse%20no%20Plano%20Kaizen%20Premium!" target="_blank" rel="noopener">Quero esse plano</a>
+                        <button data-plan="Plano Kezai Pro">Quero esse plano</button>
                     </div>
                 </div>
 
                 <!-- ── PLANO PREMIUM ── -->
                 <div class="plan-card">
-                    <div class="plan-badge">🥇</div>
-                    <p class="plan-level">Plano Completo</p>
+                    <p class="plan-level">Para ir além</p>
                     <h3 class="plan-name">Kezai <em>Premium</em></h3>
                     <p class="plan-desc">Para empresas que querem uma presença digital realmente forte.</p>
 
@@ -198,11 +256,11 @@
                     </ul>
 
                     <div class="plan-bonus">
-                        🎁&nbsp; Landing Page profissional inclusa
+                        🎁&nbsp; Landing page inclusa
                     </div>
 
                     <div class="plan-cta-btn">
-                        <a href="https://wa.me/5511959105383?text=Olá,%20tenho%20interesse%20no%20Plano%20Kaizen%20Premium!" target="_blank" rel="noopener">Quero esse plano</a>
+                        <button data-plan="Plano Kezai Premium">Quero esse plano</button>
                     </div>
                 </div>
 
@@ -225,46 +283,50 @@
         <div class="wrap">
 
             <div class="reveal">
-                <div class="eyebrow">Kezai Digital — Portfólio</div>
+                <div class="eyebrow">Portfólio</div>
                 <h2 class="sec-title">Sites que <span class="ac">convertem</span></h2>
-                <p class="kp-sec-sub">Cada projeto entregue com identidade visual única, performance e foco em gerar resultado real para o negócio.</p>
+                <p class="kp-sec-sub">Alguns sites e páginas que criamos. Clique para abrir e navegar.</p>
             </div>
 
             <div class="portfolio-grid">
 
                 <!--Card 1 -->
                 <a href="https://izaquesr.github.io/lojaDeRoupa/" target="_blank" rel="noopener"
-                   class="proj-card reveal d1" aria-label="Abrir site Noxe Shop">
+                    class="proj-card reveal d1" aria-label="Abrir site Noir Shop">
                     <div class="proj-thumb t1">
-                        <div class="thumb-label">Noir</div>
                         <div class="thumb-overlay"><span>Ver Site ↗</span></div>
                     </div>
                     <div class="proj-info">
                         <p class="proj-tag">Moda &amp; Lifestyle</p>
                         <h3 class="proj-name">Noir Shop</h3>
-                        <p class="proj-desc">E-commerce premium com identidade visual, catálogo de produtos, checkout via WhatsApp.</p>
+                        <p class="proj-desc">Loja virtual com identidade própria, catálogo de produtos e pedido via
+                            WhatsApp.</p>
                         <span class="proj-link">Ver projeto
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M7 17L17 7M17 7H7M17 7v10"/>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17L17 7M17 7H7M17 7v10" />
                             </svg>
                         </span>
                     </div>
-                </a> 
+                </a>
 
                 <!-- Card 2 -->
                 <a href="https://confeitaria-eosin.vercel.app/" target="_blank" rel="noopener"
-                   class="proj-card reveal d2" aria-label="Abrir site La douceur">
+                    class="proj-card reveal d2" aria-label="Abrir site La douceur">
                     <div class="proj-thumb t2">
                         <!-- <div class="thumb-label">La douceur</div> -->
                         <div class="thumb-overlay"><span>Ver Site ↗</span></div>
                     </div>
                     <div class="proj-info">
-                        <p class="proj-tag">Restaurante</p>
+                        <p class="proj-tag">Confeitaria</p>
                         <h3 class="proj-name">La douceur</h3>
-                        <p class="proj-desc">Experiência digital desenvolvida para valorizar cada produto da confeitaria, apresentar o cardápio de forma organizada e tornar o processo de pedido mais simples e agradável.</p>
+                        <p class="proj-desc">Experiência digital desenvolvida para valorizar cada produto da
+                            confeitaria, apresentar o cardápio de forma organizada e tornar o processo de pedido mais
+                            simples e agradável.</p>
                         <span class="proj-link">Ver projeto
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M7 17L17 7M17 7H7M17 7v10"/>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17L17 7M17 7H7M17 7v10" />
                             </svg>
                         </span>
                     </div>
@@ -272,7 +334,7 @@
 
                 <!-- Card 3 -->
                 <a href="https://izaquesr.github.io/barbeariaDiamante/" target="_blank" rel="noopener"
-                   class="proj-card reveal d3" aria-label="Abrir site Barber Shop">
+                    class="proj-card reveal d3" aria-label="Abrir site Barber Shop">
                     <div class="proj-thumb t3">
                         <!-- <div class="thumb-label">Barber Shop</div> -->
                         <div class="thumb-overlay"><span>Ver Site ↗</span></div>
@@ -280,10 +342,12 @@
                     <div class="proj-info">
                         <p class="proj-tag">Barbearia</p>
                         <h3 class="proj-name">Barber Shop</h3>
-                        <p class="proj-desc">Plataforma desenvolvida para apresentar serviços, fortalecer a identidade da barbearia e facilitar o agendamento de horários.</p>
+                        <p class="proj-desc">Plataforma desenvolvida para apresentar serviços, fortalecer a identidade
+                            da barbearia e facilitar o agendamento de horários.</p>
                         <span class="proj-link">Ver projeto
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M7 17L17 7M17 7H7M17 7v10"/>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17L17 7M17 7H7M17 7v10" />
                             </svg>
                         </span>
                     </div>
@@ -291,7 +355,7 @@
 
                 <!-- Card 4 — MusicsAndrade -->
                 <a href="https://musicsandradejoowz.vercel.app/" target="_blank" rel="noopener"
-                   class="proj-card reveal d1" aria-label="Abrir site MusicsAndrade">
+                    class="proj-card reveal d1" aria-label="Abrir site MusicsAndrade">
                     <div class="proj-thumb t4">
                         <!--<div class="thumb-label">MUSIC</div> -->
                         <div class="thumb-overlay"><span>Ver Site ↗</span></div>
@@ -299,10 +363,12 @@
                     <div class="proj-info">
                         <p class="proj-tag">Educação</p>
                         <h3 class="proj-name">MusicsAndrade</h3>
-                        <p class="proj-desc">Site para escola de música em SP com identidade e seção de cursos e contato.</p>
+                        <p class="proj-desc">Site para escola de música em SP com identidade e seção de cursos e
+                            contato.</p>
                         <span class="proj-link">Ver projeto
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M7 17L17 7M17 7H7M17 7v10"/>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17L17 7M17 7H7M17 7v10" />
                             </svg>
                         </span>
                     </div>
@@ -310,7 +376,7 @@
 
                 <!-- Card 5 -->
                 <a href="https://cardapiodigital-chi.vercel.app/" target="_blank" rel="noopener"
-                   class="proj-card reveal d2" aria-label="Abrir site Cardápio dgital">
+                    class="proj-card reveal d2" aria-label="Abrir site Sabor &amp; Arte">
                     <div class="proj-thumb t5">
                         <!-- <div class="thumb-label">S.A</div> -->
                         <div class="thumb-overlay"><span>Ver Site ↗</span></div>
@@ -318,46 +384,54 @@
                     <div class="proj-info">
                         <p class="proj-tag">Cardápio digital</p>
                         <h3 class="proj-name">Sabor & Arte</h3>
-                        <p class="proj-desc">Cardápio digital desenvolvido para facilitar os pedidos, destacar os produtos e proporcionar uma experiência rápida e intuitiva para os clientes.</p>
+                        <p class="proj-desc">Cardápio digital desenvolvido para facilitar os pedidos, destacar os
+                            produtos e proporcionar uma experiência rápida e intuitiva para os clientes.</p>
                         <span class="proj-link">Ver projeto
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M7 17L17 7M17 7H7M17 7v10"/>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17L17 7M17 7H7M17 7v10" />
                             </svg>
                         </span>
                     </div>
                 </a>
 
                 <!-- Card 6 -->
-                <a href="https://clinica-geral-dusky.vercel.app/" class="proj-card reveal d3" aria-label="Abrir site Clinica">
+                <a href="https://clinica-geral-dusky.vercel.app/" target="_blank" rel="noopener"
+                    class="proj-card reveal d3" aria-label="Abrir site Clínica Lumina">
                     <div class="proj-thumb t6">
                         <!-- <div class="thumb-label">+</div> -->
                         <div class="thumb-overlay"><span>Ver Site ↗</span></div>
                     </div>
                     <div class="proj-info">
-                        <p class="proj-tag">Clinica</p>
-                        <h3 class="proj-name">Clinica Lumina</h3>
-                        <p class="proj-desc">Experiência digital elegante desenvolvida para destacar serviços, fortalecer a marca e gerar mais contatos para a clínica.</p>
-                        <span class="proj-link">Ver Site ↗
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M7 17L17 7M17 7H7M17 7v10"/>
+                        <p class="proj-tag">Clínica</p>
+                        <h3 class="proj-name">Clínica Lumina</h3>
+                        <p class="proj-desc">Site institucional elegante para apresentar os serviços e facilitar o
+                            contato com a clínica.</p>
+                        <span class="proj-link">Ver projeto
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17L17 7M17 7H7M17 7v10" />
                             </svg>
                         </span>
                     </div>
                 </a>
 
                 <!--Card 7-->
-                  <a href="https://izaquesr.github.io/clinicaGeral/" class="proj-card reveal d3" aria-label="Abrir site Clinica">
+                <a href="https://izaquesr.github.io/clinicaGeral/" target="_blank" rel="noopener"
+                    class="proj-card reveal d3" aria-label="Abrir site Clínica Geral">
                     <div class="proj-thumb t7">
                         <!-- <div class="thumb-label">+</div> -->
                         <div class="thumb-overlay"><span>Ver Site ↗</span></div>
                     </div>
                     <div class="proj-info">
-                        <p class="proj-tag">Clinica</p>
-                        <h3 class="proj-name">Clinica Geral</h3>
-                        <p class="proj-desc">Experiência digital elegante desenvolvida para destacar serviços, fortalecer a marca e gerar mais contatos para a clínica.</p>
-                        <span class="proj-link">Ver Site ↗
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M7 17L17 7M17 7H7M17 7v10"/>
+                        <p class="proj-tag">Clínica</p>
+                        <h3 class="proj-name">Clínica Geral</h3>
+                        <p class="proj-desc">Site claro e direto, com serviços em destaque e caminho rápido para o
+                            agendamento.</p>
+                        <span class="proj-link">Ver projeto
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17L17 7M17 7H7M17 7v10" />
                             </svg>
                         </span>
                     </div>
@@ -367,25 +441,50 @@
         </div><!-- /wrap -->
     </section>
 
-    <!-- CTA SECTION -->
-    <div
-        style="background:var(--bg2);border-top:1px solid var(--purple-line);border-bottom:1px solid var(--purple-line);padding:60px 5vw;text-align:center;position:relative;z-index:1;overflow:hidden">
-        <div
-            style="position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(27,95,236,.1) 0%,transparent 70%);pointer-events:none">
+    <!-- FAQ -->
+    <section id="faq">
+        <div class="wrap">
+            <div class="reveal">
+                <div class="eyebrow">Dúvidas frequentes</div>
+                <h2 class="sec-title">Antes de <span class="ac">chamar</span></h2>
+            </div>
+            <div class="faq-list">
+                <details class="faq-i reveal">
+                    <summary>Preciso fechar um pacote?</summary>
+                    <p>Não. Cada serviço é vendido separado: você contrata só o que faz sentido para o seu negócio e
+                        pode somar outros depois.</p>
+                </details>
+                <details class="faq-i reveal">
+                    <summary>Como funciona o orçamento?</summary>
+                    <p>Você clica em “Pedir orçamento”, escolhe o serviço e conta rapidamente sobre o seu negócio. A
+                        mensagem já abre no WhatsApp e a proposta chega por lá, sem compromisso.</p>
+                </details>
+                <details class="faq-i reveal">
+                    <summary>Qual a diferença entre landing page e site completo?</summary>
+                    <p>A landing page é uma única página focada em uma ação (chamar no WhatsApp, agendar, comprar). O
+                        site completo tem várias páginas, como serviços, catálogo ou cardápio, e serve como a “casa”
+                        digital do negócio.</p>
+                </details>
+                <details class="faq-i reveal">
+                    <summary>Posso ver exemplos do trabalho?</summary>
+                    <p>Sim. Os sites estão na seção Portfólio e os conteúdos estão no nosso Instagram, @kezai.digital.
+                    </p>
+                </details>
+            </div>
         </div>
-        <div style="position:relative;z-index:1">
-            <div class="sec-tag reveal" style="justify-content:center">Pronto para transformar seu negócio?</div>
-            <h2 class="sec-h2 reveal rd1" style="text-align:center;margin-bottom:16px">Sua marca como uma
-                <span>máquina de clientes</span>
+    </section>
+
+    <!-- CTA SECTION -->
+    <div class="cta-band">
+        <div class="wrap reveal">
+            <h2 class="sec-title" style="margin-bottom:12px">Vamos tirar o seu projeto <span class="ac">do papel?</span>
             </h2>
-            <p style="font-size:14px;color:var(--gray);margin-bottom:32px;font-weight:300" class="reveal rd2">Me
-                chama no direct ou pede um orçamento agora. Vamos conversar sobre o melhor pacote para o seu
-                negócio.</p>
-            <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap" class="reveal rd3">
-                <button class="btn-purple" data-plan="Quero conversar sobre meu negócio" id="ctaOrcBtn">Pedir
-                    Orçamento Agora</button>
-                <a href="https://wa.me/5511992345678" target="_blank" class="btn-outline-p">Me chamar no
-                    WhatsApp</a>
+            <p class="cta-p">Conte o que você precisa e receba uma proposta sem compromisso.</p>
+            <div class="cta-btns">
+                <button class="btn-purple" data-plan="Ainda não sei — quero conversar" id="ctaOrcBtn">Pedir
+                    Orçamento</button>
+                <a href="#" data-wa="Olá! Vim pelo site da Kezai Digital e quero conversar." target="_blank"
+                    rel="noopener" class="btn-outline-p">Chamar no WhatsApp</a>
             </div>
         </div>
     </div>
@@ -394,43 +493,48 @@
     <footer>
         <div class="footer-inner">
             <div>
-                <div class="fl-logo"><h2>Kezai Digital</h2></div>
-                <p class="fl-p">Conteúdo estratégico que atrai, prende e converte. Transformo vídeos em clientes.
+                <div class="fl-logo">
+                    <h2>Kezai Digital</h2>
+                </div>
+                <p class="fl-p">Vídeo, foto, redes sociais e sites para negócios locais.
                 </p>
             </div>
             <div>
                 <div class="fc-h">Serviços</div>
                 <ul class="fc-ul">
-                    <li><a href="#planos">Pacote Start</a></li>
-                    <li><a href="#planos">Pacote Pro</a></li>
-                    <li><a href="#planos">Pacote Premium</a></li>
-                    <li><a href="#sites">Criação de Sites</a></li>
+                    <li><a href="#servicos">Vídeo e foto</a></li>
+                    <li><a href="#planos">Gestão de redes sociais</a></li>
+                    <li><a href="#servicos">Landing page e sites</a></li>
+                    <li><a href="#faq">Dúvidas frequentes</a></li>
                 </ul>
             </div>
             <div>
                 <div class="fc-h">Links</div>
                 <ul class="fc-ul">
-                    <li><a href="https://wa.me/5511959105383" target="_blank">WhatsApp</a></li>
-                    <li><a href="https://www.instagram.com/kezai.digital?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">Instagram</a></li>
+                    <li><a href="#" data-wa="Olá! Vim pelo site da Kezai Digital." target="_blank"
+                            rel="noopener">WhatsApp</a></li>
+                    <li><a href="https://www.instagram.com/kezai.digital" target="_blank">Instagram</a></li>
                     <li><a href="#" id="footerOrcBtn">Pedir Orçamento</a></li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>© 2025 <span>Kezai Digital</span> — Todos os direitos reservados</p>
-            <p style="color:rgba(255,255,255,.15)">Conteúdo que <span>Gera Resultados</span></p>
+            <p>© <span id="year">2026</span> <span>Kezai Digital</span> — Todos os direitos reservados</p>
+            <p style="color:rgba(255,255,255,.15)">Feito para <span>negócios locais</span></p>
         </div>
     </footer>
 
     <!-- FLOATS -->
     <div class="floats">
-        <a href="https://wa.me/5511959105383" target="_blank" class="fb fb-wa" title="WhatsApp">
+        <a href="#" data-wa="Olá! Vim pelo site da Kezai Digital." target="_blank" rel="noopener" class="fb fb-wa"
+            title="WhatsApp" aria-label="Chamar no WhatsApp">
             <svg viewBox="0 0 24 24" fill="white">
                 <path
                     d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12 12 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12.004 2C6.48 2 2 6.48 2 12.004c0 1.85.504 3.585 1.376 5.073L2 22l5.044-1.322A9.958 9.958 0 0012.004 22C17.52 22 22 17.52 22 12.004S17.52 2 12.004 2z" />
             </svg>
         </a>
-        <a href="https://www.instagram.com/kezai.digital?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="fb fb-ig" title="Instagram">
+        <a href="https://www.instagram.com/kezai.digital" target="_blank" rel="noopener" class="fb fb-ig"
+            title="Instagram" aria-label="Instagram da Kezai Digital">
             <svg viewBox="0 0 24 24" fill="white">
                 <path
                     d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
@@ -440,25 +544,39 @@
 
     <!-- ORC MODAL -->
     <div class="orc-overlay" id="orcOverlay"></div>
-    <div class="orc-modal" id="orcModal">
+    <div class="orc-modal" id="orcModal" role="dialog" aria-modal="true" aria-label="Pedir orçamento">
         <div class="orc-handle"></div>
-        <button class="orc-close" id="orcClose">✕</button>
+        <button class="orc-close" id="orcClose" aria-label="Fechar">✕</button>
         <div class="orc-inner">
             <div class="orc-top">
                 <div class="orc-title">Pedir <span>Orçamento</span></div>
                 <div class="orc-sub">Preencha abaixo e te retorno em instantes</div>
             </div>
-            <div class="orc-plan-chip" id="orcPlanChip">Plano selecionado</div>
             <div class="f-group">
-                <label>Seu nome</label>
+                <label for="fServico">Serviço de interesse</label>
+                <select id="fServico">
+                    <option>Edição de vídeo</option>
+                    <option>Gravação de vídeo</option>
+                    <option>Fotos de produto e ambiente</option>
+                    <option>Gestão de redes sociais</option>
+                    <option>Landing page</option>
+                    <option>Site completo (web design)</option>
+                    <option>Plano Kezai Start</option>
+                    <option>Plano Kezai Pro</option>
+                    <option>Plano Kezai Premium</option>
+                    <option>Ainda não sei — quero conversar</option>
+                </select>
+            </div>
+            <div class="f-group">
+                <label for="fNome">Seu nome</label>
                 <input type="text" id="fNome" placeholder="Como posso te chamar?">
             </div>
             <div class="f-group">
-                <label>Nome do seu negócio</label>
+                <label for="fNegocio">Nome do seu negócio</label>
                 <input type="text" id="fNegocio" placeholder="Nome da sua empresa ou marca">
             </div>
             <div class="f-group">
-                <label>Mensagem <span class="f-opt">(opcional)</span></label>
+                <label for="fMsg">Mensagem <span class="f-opt">(opcional)</span></label>
                 <textarea id="fMsg" placeholder="Conta mais sobre o que você precisa..."></textarea>
             </div>
             <button class="btn-send-wa" id="sendWaBtn">
@@ -473,7 +591,7 @@
         </div>
     </div>
 
-   <script src="./script.js"></script>
+    <script src="./script.js"></script>
 </body>
 
 </html>
